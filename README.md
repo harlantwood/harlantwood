@@ -21,14 +21,15 @@ I'm a lifelong coder, decentralized systems architect, and AI engineer. I'm the 
 
 ### 🌌 Open Source Highlights
 
-#### **[Smallest Federated Wiki](https://github.com/WardCunningham/Smallest-Federated-Wiki/pull/204)**
-
-Many years ago, I worked with Ward Cunningham on Smallest Federated Wiki, and added a couchdb backend in <https://github.com/WardCunningham/Smallest-Federated-Wiki/pull/204>, leading to a happy nerd moment:
-![](images/Ward-happy.png)
-
 #### **[TrustGraph](https://github.com/trustgraph/trustgraph)**
 
-TrustGraph is an open source passion project, built as an interoperable format for decentralized reputation information. Designed to enable self-sovereign identity and selective sharing, TrustGraph sets the foundation for systems like peer-to-peer credit ratings, academic review and establishing trust in global networks.  The most active repo is currently the [TrustGraph Holochain library](https://github.com/trustgraph/trustgraph-holochain).
+TrustGraph is an open protocol for decentralized trust and reputation. Each rating, vouch or review is a small signed statement called a Trust Atom, published as a standard W3C Verifiable Credential. There is no global score: you see the world through your own ratings and those of the people you trust.
+
+I'm currently building the reference implementation: a pure Rust core that runs as a command line tool, in the browser via WebAssembly, and as a native Node.js module. It's pre-release, and the work is happening in the open in [this pull request](https://github.com/trustgraph/trustgraph/pull/46).
+
+#### **[TrustGraph Holochain](https://github.com/trustgraph/trustgraph-holochain)**
+
+A Rust library that brings TrustGraph to [Holochain](https://www.holochain.org) apps. It stores Trust Atoms as paired Holochain links, so an app can create ratings and query them by source, target, content or value, with no central server.
 
 #### **[Work.nation](https://github.com/worknation/work.nation?tab=readme-ov-file#worknation)**
 
